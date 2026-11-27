@@ -6661,18 +6661,18 @@ static IntPatch_ImpImpIntersection::IntStatus CyCyNoGeometric(
 
   // See CriticalPointsComputing(...) function to get detail information about this array.
   const Standard_Integer aNbCritPointsMax           = 12;
-  Standard_Real          anU1crit[aNbCritPointsMax] = {Precision::Infinite(),
-                                                       Precision::Infinite(),
-                                                       Precision::Infinite(),
-                                                       Precision::Infinite(),
-                                                       Precision::Infinite(),
-                                                       Precision::Infinite(),
-                                                       Precision::Infinite(),
-                                                       Precision::Infinite(),
-                                                       Precision::Infinite(),
-                                                       Precision::Infinite(),
-                                                       Precision::Infinite(),
-                                                       Precision::Infinite()};
+  Standard_Real          anU1crit[aNbCritPointsMax] = {Standard_Real(Precision::Infinite()),
+                                                       Standard_Real(Precision::Infinite()),
+                                                       Standard_Real(Precision::Infinite()),
+                                                       Standard_Real(Precision::Infinite()),
+                                                       Standard_Real(Precision::Infinite()),
+                                                       Standard_Real(Precision::Infinite()),
+                                                       Standard_Real(Precision::Infinite()),
+                                                       Standard_Real(Precision::Infinite()),
+                                                       Standard_Real(Precision::Infinite()),
+                                                       Standard_Real(Precision::Infinite()),
+                                                       Standard_Real(Precision::Infinite()),
+                                                       Standard_Real(Precision::Infinite())};
 
   // This list of critical points is not full because it does not contain any points
   // which intersection line goes through V-bounds of cylinders in.
